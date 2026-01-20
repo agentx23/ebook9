@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 2: Temperature and Heat - Science eBOOK</title>
+    <meta name="description" content="Chapter 2: Temperature and Heat - Thermal expansion, heat transfer, and thermodynamics">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="../icons/icon-192.png">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- MathJax for formulas -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="back-to-home">← Home</a>
+                    <div class="chapter-title" id="currentChapter">Chapter 2: Temperature and Heat</div>
+                </div>
+                <div class="header-right">
+                    <div class="streak-counter" id="streakCounter" title="Your reading streak">
+                        <span class="streak-icon">🔥</span>
+                        <span id="streakDays">0</span> day streak
+                    </div>
+                    <button class="offline-indicator" id="offlineStatus">
+                        <span class="status-dot"></span>
+                        Online
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Chapter Contents</h2>
+                <button class="close-sidebar" id="closeSidebar">×</button>
+            </div>
+
+            <div class="toc-list">
+                <div class="toc-part">
+                    <h3>TEMPERATURE AND HEAT</h3>
+                    <ul>
+                        <li><a href="#section1" class="toc-link active">2.1 Temperature</a></li>
+                        <li><a href="#section2" class="toc-link">2.2 Thermal Expansion</a></li>
+                        <li><a href="#section3" class="toc-link">2.3 Heat</a></li>
+                        <li><a href="#section4" class="toc-link">2.4 Heat Transfer</a></li>
+                        <li><a href="#section5" class="toc-link">2.5 Applications</a></li>
+                    </ul>
+                </div>
+
+                <div class="quick-nav">
+                    <a href="../index.html" class="btn-secondary">← Back to Home</a>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="chapterProgressFill"></div>
+                        </div>
+                        <span id="chapterProgressText">0% read</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Controls -->
+            <div class="navigation-controls">
+                <button class="nav-btn" id="prevChapter">← Previous Chapter</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="menu-icon">📚</span> Contents
+                </button>
+                <button class="nav-btn" id="nextChapter">Next Chapter →</button>
+            </div>
+
+            <!-- Book Content -->
+            <div class="book-content" id="bookContent">
+                <!-- TEMPERATURE AND HEAT SECTION -->
+                <section id="section1" class="content-section">
+                    <div class="chapter-header">
+                        <div class="chapter-number">Chapter 2</div>
+                        <h1 class="chapter-title-main">TEMPERATURE AND HEAT</h1>
+                    </div>
+
+                    <h2>2.1 Temperature</h2>
+                    <h3>2.1.1 Temperature Units</h3>
+                    <p>The most common unit for temperature is <strong>Degrees Celsius (°C)</strong> also called Degrees Centigrade. This unit was made in such a way that the melting point of water is 0°C and the boiling point of water is 100°C at 1 atmosphere.</p>
+                    <p>Another unit of temperature is the <strong>Kelvin (K)</strong>. The temperature 0K is called absolute zero. Absolute zero is the temperature that is conventionally thought to be the temperature at which there is no more heat in a body.
+                        That is, the motion of all particles ceases. Another important note is that degree celsius and kelvin have an equivalent scale. That is 1°C change in temperature is the same as 1K change in temperature.</p>
+                    <p>Yet another unit for temperature is the <strong>Degree Fahrenheit (°F)</strong> which is used in some western nations. In the Fahrenheit scale, the freezing point of water is 32°F and the boiling point of water is 212°F. The fahrenheit
+                        scale is not equivalent to that of degree celsius and kelvin.</p>
+
+                    <div class="formula">
+                        <p><strong>Temperature Conversion Formulas:</strong></p>
+                        <p>°C to K: \( K = °C + 273.15 \)</p>
+                        <p>°C to °F: \( °F = \frac{9}{5}°C + 32 \)</p>
+                        <p>°F to °C: \( °C = \frac{5}{9}(°F - 32) \)</p>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 1:</strong> The temperature of a block of metal is 342K. What is the temperature in Degree Celsius?
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>\( °C = K - 273.15 = 342 - 273.15 = 68.85°C \)</p>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2:</strong> A normal human body temperature is 37°C. What is the temperature in Degrees Fahrenheit?
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>\( °F = \frac{9}{5} × 37 + 32 = 66.6 + 32 = 98.6°F \)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section2" class="content-section">
+                    <h2>2.2 Thermal Expansion</h2>
+                    <h3>2.2.1 Thermometers</h3>
+                    <p>Thermometers are instruments which measure the change in temperature of an object by measuring the change in a physical property of the object.</p>
+
+                    <p>The main physical properties that change with changes in temperature are:</p>
+                    <ul>
+                        <li>Volume of a liquid</li>
+                        <li>Length of a solid</li>
+                        <li>Pressure of a gas at constant volume</li>
+                        <li>Electrical resistance of a conductor</li>
+                        <li>Radiation emitted by an object at high temperatures</li>
+                    </ul>
+
+                    <p>We can establish temperature scales based on the range of temperatures and the way particular physical properties of a substance(s) change over the range of temperatures.</p>
+
+                    <h3>2.2.2 Types of Thermometers</h3>
+                    <p>The following are some types of temperature measuring devices:</p>
+
+                    <div class="thermometer-grid">
+                        <div class="thermometer-card">
+                            <h4>Liquid-in-glass Thermometer</h4>
+                            <p>The liquid-in-glass thermometer makes use of the fact that liquid volume increases when temperature increases. Such thermometers are made by having a liquid, usually mercury or alcohol, sealed in a hollow glass rod. Temperature
+                                measurement is made when liquid expands. A draw back to the use of such thermometers is the limited range of temperatures. Most clinical thermometers are of this type.</p>
+                            <div class="figure-small">
+                                <p><em>[PHOTO of liquid-in-glass thermometer]</em></p>
+                            </div>
+                        </div>
+
+                        <div class="thermometer-card">
+                            <h4>Bimetallic Strip</h4>
+                            <p>The bimetallic strip (or compound bar) is composed of two different metals whose lengths expand at different rates when temperature increases and contract at different rates when temperature is decreased. The expansion and
+                                contraction at different rates causes the bimetallic strip to bend. It is often used in industries where high temperatures are measured. It may be limited to temperatures which are less than the melting point of both metals.</p>
+                            <div class="figure-small">
+                                <p><em>[PHOTO of bimetallic strip]</em></p>
+                            </div>
+                        </div>
+
+                        <div class="thermometer-card">
+                            <h4>Thermocouple</h4>
+                            <p>The thermocouple consists of two different metal wires. One end is in a reference temperature (ice) while the other is used as a probe. Both wires are connected to a sensitive electric meter such as a galvanometer. When the
+                                probe-end is held at a higher temperature, the galvanometer gives a reading for the p.d. of both ends of a wire. The potential difference between these metals is proportional to the difference in temperature.</p>
+                            <div class="figure-small">
+                                <p><em>[PHOTO of thermocouple]</em></p>
+                            </div>
+                        </div>
+
+                        <div class="thermometer-card">
+                            <h4>Resistance Thermometers</h4>
+                            <p>Resistance thermometers make use of the fact that resistance increases with an increase in temperature. A probe is made from a conducting wire and connected to a circuit with a meter which can give the reading of the resistance
+                                of the wire.</p>
+                        </div>
+
+                        <div class="thermometer-card">
+                            <h4>Pyrometers</h4>
+                            <p>Pyrometers make use of the fact that hot bodies give off electromagnetic (EM) radiation (infrared part of the EM spectrum).</p>
+                        </div>
+
+                        <div class="thermometer-card">
+                            <h4>Constant-Volume Gas Thermometer</h4>
+                            <p>This thermometer makes use of the property of gases where if the volume of a gas is constant then temperature is proportional to pressure. Below is a diagram of such a thermometer. When the temperature of the gas is increased,
+                                its pressure is increased.</p>
+                            <div class="figure-small">
+                                <p><em>[PHOTO of constant-volume gas thermometer]</em></p>
+                            </div>
+                            <p>The temperature in a constant-volume gas thermometer is measured by the change in pressure of the gas at different temperatures.</p>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 3:</strong>
+                        <p>A liquid thermometer is calibrated by immersing it in melting ice and then in boiling water. The column of the liquid is respectively 4cm and 29cm.</p>
+
+                        <p>(a) What is the average change in length (cm) per unit change in temperature (°C) of the liquid?</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>This question is asking us to find by how much the length of the liquid column changes for every 1°C change in temperature. The melting point of water is 0°C while the boiling point of water is 100°C. We calculate this as follows:</p>
+                            <p>Change in length = 29cm - 4cm = 25cm</p>
+                            <p>Change in temperature = 100°C - 0°C = 100°C</p>
+                            <p>Average change per °C = 25cm / 100°C = 0.25cm/°C</p>
+                        </div>
+
+                        <p>(b) Find the temperature when the column is 10.0cm long.</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>To find the temperature we divide the length by the answer in (a).</p>
+                            <p>10cm ÷ 0.25cm/°C = 40°C</p>
+                        </div>
+
+                        <p>(c) What is the height of the column of liquid at 65°C?</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>To find the height of the column, we multiply the result in (a) by the temperature.</p>
+                            <p>0.25cm/°C × 65°C = 16.25cm</p>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 4:</strong>
+                        <p>The following graph shows the change in resistance of a conductor as temperature increases.</p>
+
+                        <div class="figure">
+                            <div class="figure-title">Resistance versus Temperature Graph</div>
+                            <div class="figure-content">
+                                <p><em>[GRAPH showing resistance vs temperature]</em></p>
+                            </div>
+                        </div>
+
+                        <p>(a) What is the resistance of the conductor at 280K?</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>From the graph the temperature 280K corresponds with 13Ω.</p>
+                        </div>
+
+                        <p>(b) If room temperature is 25°C, find the resistance of the conductor at that temperature.</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>First convert 25°C to Kelvin:</p>
+                            <p>K = 25 + 273 = 298K</p>
+                            <p>According to the graph, the resistance of the conductor is approximately 15Ω at 298K.</p>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 5:</strong>
+                        <p>One end of a thermocouple probe is kept in an ice-water mixture at 0°C while the other is inserted into boiling water at 100°C. The reading on the meter is 64µA.</p>
+                        <p>When one of the probes is kept in ice-water while the other is immersed in warm water, the reading on the thermocouple becomes 84µA.</p>
+                        <p>What is the temperature of the warm water?</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>To answer this question we should note that the change in temperature (ΔT) is proportional to the change in current (ΔI).</p>
+                            <p>For boiling water: ΔT₁ = 100°C - 0°C = 100°C, I₁ = 64µA</p>
+                            <p>For warm water: ΔT₂ = T - 0°C = T°C, I₂ = 84µA</p>
+                            <p>Using proportion: \(\frac{ΔT₁}{I₁} = \frac{ΔT₂}{I₂}\)</p>
+                            <p>\(\frac{100}{64} = \frac{T}{84}\)</p>
+                            <p>\(T = \frac{100 × 84}{64} = 131.25°C\)</p>
+                            <p><strong>Note:</strong> The change in temperature (ΔT) is 131.25°C which is the temperature that we are looking for. This is because one of the probes is in 0°C which is the reference. A reading will only be obtained in a thermocouple
+                                if there is a difference in temperature.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section3" class="content-section">
+                    <h2>2.3 Heat</h2>
+                    <p>The transfer of thermal energy from one body to another by difference in temperature is called heating. The heat flow between two objects depends on their temperatures.</p>
+
+                    <p>The word heat can be used to refer to the energy that is transferred between two objects before they reach thermal equilibrium. This should be distinguished from the energy that is possessed internally by all objects. We refer to the
+                        internal energy as thermal energy. In other words you can think of thermal energy as the energy that is contained in an object. Heat can be considered as any energy that is added or removed from the object. Thus when heating occurs,
+                        the thermal energy of a body is either increased or decreased.</p>
+
+                    <p>In this section of our study we will firstly look at the units used in the measurement of heat. These units are used in a variety of contexts and it is worthwhile that we identify these units as well as the methods of conversion which
+                        is the main emphasis.</p>
+
+                    <p>The second part of this section deals with heat capacity and the heat equation. This is also one of the main parts of our study on heat. In this part we look at how to calculate the amount of energy used in the process of changing
+                        the temperature of a substance.</p>
+
+                    <p>We apply the law of conservation of energy to the concept of heat and in the use of the heat equations as well as with latent heat.</p>
+
+                    <p>Finally also look at the concept of latent heat as it is applied when substances change state.</p>
+
+                    <h3>2.3.1 Heat Units</h3>
+                    <p>There are several units used in the measurement of heat as a quantity.</p>
+
+                    <p><strong>Units for heat:</strong></p>
+                    <p>The three (3) units commonly used to measure heat are calorie, BTU and the joule.</p>
+
+                    <ul>
+                        <li><strong>1 Calorie (cal)</strong> is the amount of heat required to raise the temperature of 1 gram of water by 1°C. The kilocalorie (kcal) is a unit that is often used.</li>
+                        <li><strong>1 BTU</strong> (British Thermal Unit) is the amount of heat required to raise the temperature of one pound of water by 1°F.</li>
+                        <li><strong>The Joule</strong> is the SI unit for measurement of energy.</li>
+                    </ul>
+
+                    <p><strong>Conversions between heat units:</strong></p>
+                    <ul>
+                        <li>To convert from Calories to Joules: 1 calorie = 4.2 Joules</li>
+                        <li>To convert from BTU to Joule: 1 BTU = 1,055 Joules</li>
+                    </ul>
+
+                    <div class="example-box">
+                        <strong>Example 6:</strong>
+                        <p>1 serving of butter is said to contain 1900 kcal of energy. How much energy is this in Joule and in BTU?</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>In this question we are simply converting the amount of energy already given in kilocalories to Joules and BTU.</p>
+
+                            <p><strong>From kcal to Joule:</strong></p>
+                            <p>1900 kcal = 1,900,000 cal × 4.2 J/cal = 7,980,000 J</p>
+
+                            <p><strong>From Joule to BTU:</strong></p>
+                            <p>7,980,000 J ÷ 1,055 J/BTU = 7,563.98 BTU</p>
+                        </div>
+                    </div>
+
+                    <h3>2.3.2 Heat Capacity & Specific Heat Capacity</h3>
+                    <p>Equal amounts of heat applied to equal masses of different substances tend to produce unequal temperature rise. This is a common observation in cooking for instance. If we heat the same amount of cooking oil and water in the same type
+                        of saucepan with same amount of heat, we will find that the temperature of water will be lower than that of cooking oil. This observation can be explained by the concept of heat capacity.</p>
+
+                    <h4>Heat Capacity</h4>
+                    <p>If we apply 1000J of energy to 100g of copper and 100g water, which one do you think will have the higher temperature?</p>
+
+                    <p>This question can only be answered if we know how well each of these two substances is capable of absorbing energy. The ability of a substance to absorb and release heat is known as <strong>heat capacity</strong>.</p>
+
+                    <p>The heat capacity of a substance is defined as the amount of heat required to raise the temperature of the entire substance by 1°C (or 1K).</p>
+
+                    <div class="formula">
+                        \[ C = \frac{Q}{ΔT} \]
+                        <p>Where:<br> C = Heat capacity (J/°C or J/K)<br> Q = Heat added (J)<br> ΔT = Temperature change (°C or K)</p>
+                    </div>
+
+                    <h4>Specific Heat Capacity</h4>
+                    <p>The <strong>specific heat capacity</strong> (c) is defined as the amount of heat required to raise the temperature of 1 kg of a substance by 1°C (or 1K).</p>
+
+                    <div class="formula">
+                        \[ c = \frac{Q}{mΔT} \]
+                        <p>Where:<br> c = Specific heat capacity (J/kg·°C or J/kg·K)<br> Q = Heat added (J)<br> m = Mass (kg)<br> ΔT = Temperature change (°C or K)</p>
+                    </div>
+
+                    <p>Rearranging gives the heat equation:</p>
+                    <div class="formula">
+                        \[ Q = mcΔT \]
+                    </div>
+
+                    <div class="table-container">
+                        <div class="table-title">Specific Heat Capacities of Common Substances</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Substance</th>
+                                    <th>Specific Heat Capacity (J/kg·°C)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Water</td>
+                                    <td>4186</td>
+                                </tr>
+                                <tr>
+                                    <td>Ice</td>
+                                    <td>2100</td>
+                                </tr>
+                                <tr>
+                                    <td>Steam</td>
+                                    <td>2010</td>
+                                </tr>
+                                <tr>
+                                    <td>Aluminum</td>
+                                    <td>900</td>
+                                </tr>
+                                <tr>
+                                    <td>Iron</td>
+                                    <td>450</td>
+                                </tr>
+                                <tr>
+                                    <td>Copper</td>
+                                    <td>390</td>
+                                </tr>
+                                <tr>
+                                    <td>Lead</td>
+                                    <td>130</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 7:</strong>
+                        <p>Calculate the amount of heat required to raise the temperature of 2 kg of water from 20°C to 100°C. (Specific heat capacity of water = 4186 J/kg·°C)</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>\( Q = mcΔT \)</p>
+                            <p>\( Q = 2 \times 4186 \times (100 - 20) \)</p>
+                            <p>\( Q = 2 \times 4186 \times 80 \)</p>
+                            <p>\( Q = 669,760 \, \text{J} \) or \( 669.76 \, \text{kJ} \)</p>
+                        </div>
+                    </div>
+
+                    <h3>2.3.3 Latent Heat</h3>
+                    <p>When a substance changes state (solid to liquid, liquid to gas, or vice versa), the temperature remains constant during the phase change even though heat is being added or removed. The heat absorbed or released during a phase change
+                        is called <strong>latent heat</strong>.</p>
+
+                    <p><strong>Types of latent heat:</strong></p>
+                    <ul>
+                        <li><strong>Latent heat of fusion (L<sub>f</sub>):</strong> Heat required to change 1 kg of a substance from solid to liquid at its melting point.</li>
+                        <li><strong>Latent heat of vaporization (L<sub>v</sub>):</strong> Heat required to change 1 kg of a substance from liquid to gas at its boiling point.</li>
+                    </ul>
+
+                    <div class="formula">
+                        \[ Q = mL \]
+                        <p>Where:<br> Q = Heat absorbed or released (J)<br> m = Mass (kg)<br> L = Latent heat (J/kg)</p>
+                    </div>
+
+                    <div class="table-container">
+                        <div class="table-title">Latent Heats of Common Substances</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Substance</th>
+                                    <th>Latent Heat of Fusion (kJ/kg)</th>
+                                    <th>Latent Heat of Vaporization (kJ/kg)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Water</td>
+                                    <td>334</td>
+                                    <td>2260</td>
+                                </tr>
+                                <tr>
+                                    <td>Alcohol</td>
+                                    <td>109</td>
+                                    <td>850</td>
+                                </tr>
+                                <tr>
+                                    <td>Mercury</td>
+                                    <td>11.3</td>
+                                    <td>296</td>
+                                </tr>
+                                <tr>
+                                    <td>Lead</td>
+                                    <td>23</td>
+                                    <td>850</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 8:</strong>
+                        <p>How much heat is required to convert 0.5 kg of ice at 0°C to water at 0°C? (Latent heat of fusion of ice = 334,000 J/kg)</p>
+
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <p>\( Q = mL_f \)</p>
+                            <p>\( Q = 0.5 \times 334,000 \)</p>
+                            <p>\( Q = 167,000 \, \text{J} \) or \( 167 \, \text{kJ} \)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section4" class="content-section">
+                    <h2>2.4 Heat Transfer</h2>
+                    <p>Heat can be transferred from one place to another by three methods:</p>
+
+                    <div class="heat-transfer-grid">
+                        <div class="heat-transfer-card">
+                            <h3>Conduction</h3>
+                            <p>Transfer of heat through a material without any movement of the material itself. It occurs in solids and stationary fluids.</p>
+                            <div class="formula">
+                                \[ \frac{Q}{t} = \frac{kAΔT}{d} \]
+                                <p>Where:<br> Q/t = Rate of heat transfer (W)<br> k = Thermal conductivity (W/m·K)<br> A = Cross-sectional area (m²)<br> ΔT = Temperature difference (K)<br> d = Thickness (m)</p>
+                            </div>
+                            <p><strong>Example:</strong> Heat transfer through a metal rod, cooking pan on stove.</p>
+                        </div>
+
+                        <div class="heat-transfer-card">
+                            <h3>Convection</h3>
+                            <p>Transfer of heat by the movement of fluids (liquids or gases). It occurs in fluids.</p>
+                            <p>Two types:</p>
+                            <ul>
+                                <li><strong>Natural convection:</strong> Fluid motion due to density differences caused by temperature variations.</li>
+                                <li><strong>Forced convection:</strong> Fluid motion caused by external means (fan, pump).</li>
+                            </ul>
+                            <p><strong>Example:</strong> Heating water in a pot, hot air rising.</p>
+                        </div>
+
+                        <div class="heat-transfer-card">
+                            <h3>Radiation</h3>
+                            <p>Transfer of heat by electromagnetic waves. It does not require a medium and can occur through vacuum.</p>
+                            <div class="formula">
+                                \[ P = eσAT^4 \]
+                                <p>Where:<br> P = Radiated power (W)<br> e = Emissivity (0 to 1)<br> σ = Stefan-Boltzmann constant (5.67×10⁻⁸ W/m²·K⁴)<br> A = Surface area (m²)<br> T = Absolute temperature (K)</p>
+                            </div>
+                            <p><strong>Example:</strong> Heat from the sun, heat from a fire.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section5" class="content-section">
+                    <h2>2.5 Applications</h2>
+
+                    <h3>2.5.1 Everyday Applications</h3>
+                    <ul>
+                        <li><strong>Thermos Flasks:</strong> Use vacuum to minimize heat transfer by conduction and convection, and reflective surfaces to reduce radiation.</li>
+                        <li><strong>House Insulation:</strong> Uses materials with low thermal conductivity (like fiberglass) to reduce heat loss.</li>
+                        <li><strong>Radiators:</strong> Use convection currents to distribute heat in rooms.</li>
+                        <li><strong>Cooling Systems:</strong> Use specific heat capacity of water in car radiators and industrial cooling.</li>
+                        <li><strong>Cooking:</strong> Different cooking methods utilize different heat transfer methods.</li>
+                    </ul>
+
+                    <h3>2.5.2 Industrial Applications</h3>
+                    <ul>
+                        <li><strong>Heat Exchangers:</strong> Used in power plants, refrigeration, and air conditioning systems.</li>
+                        <li><strong>Insulation Materials:</strong> Development of materials with very low thermal conductivity for energy conservation.</li>
+                        <li><strong>Thermal Management in Electronics:</strong> Heat sinks and cooling systems for computers and electronic devices.</li>
+                        <li><strong>Solar Energy Systems:</strong> Use of radiation principles to capture and utilize solar energy.</li>
+                    </ul>
+
+                    <h3>2.5.3 Environmental Applications</h3>
+                    <ul>
+                        <li><strong>Greenhouse Effect:</strong> Understanding of radiation balance in Earth's atmosphere.</li>
+                        <li><strong>Climate Control:</strong> Design of energy-efficient buildings using heat transfer principles.</li>
+                        <li><strong>Ocean and Atmospheric Circulation:</strong> Large-scale convection currents that drive weather patterns.</li>
+                    </ul>
+
+                    <div class="chapter-summary">
+                        <h3>Chapter 2 Summary</h3>
+                        <p>This chapter covered the fundamental principles of temperature and heat transfer:</p>
+                        <ul>
+                            <li>Temperature scales and conversions</li>
+                            <li>Thermal expansion and thermometers</li>
+                            <li>Heat units and conversions</li>
+                            <li>Specific heat capacity and latent heat</li>
+                            <li>Heat transfer mechanisms: conduction, convection, radiation</li>
+                            <li>Practical applications in daily life and industry</li>
+                        </ul>
+                    </div>
+
+                    <div class="review-questions">
+                        <h3>Review Questions - Chapter 2</h3>
+                        <ol>
+                            <li>Differentiate between Celsius, Kelvin, and Fahrenheit temperature scales.</li>
+                            <li>Explain how a liquid-in-glass thermometer works.</li>
+                            <li>What is specific heat capacity and why is water's specific heat capacity important?</li>
+                            <li>Calculate the heat required to raise 500g of water from 20°C to 80°C.</li>
+                            <li>Explain the three methods of heat transfer with examples.</li>
+                            <li>What is latent heat and how does it differ from specific heat?</li>
+                            <li>Describe how insulation works in a thermos flask.</li>
+                            <li>Convert 68°F to °C and Kelvin.</li>
+                        </ol>
+                    </div>
+                </section>
+
+                <!-- Chapter Navigation -->
+                <div class="chapter-navigation">
+                    <div class="nav-info">
+                        <span>Chapter 2 of 3</span>
+                        <span id="currentSection">Section 1</span>
+                    </div>
+                    <div class="nav-buttons">
+                        <a href="chapters/chapter1.html" class="btn-secondary">← Previous Chapter</a>
+                        <button class="btn-primary" id="markComplete">✓ Mark Chapter Complete</button>
+                        <a href="chapters/chapter3.html" class="btn-primary">Next Chapter →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Navigation -->
+            <div class="page-nav">
+                <div class="page-info">
+                    Section <span id="currentSectionNumber">1</span> of <span id="totalSections">5</span>
+                </div>
+                <div class="page-buttons">
+                    <button class="page-btn" id="prevSection">← Prev</button>
+                    <button class="page-btn" id="nextSection">Next →</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span id="lastRead">Reading Chapter 2</span>
+                </div>
+                <div class="footer-center">
+                    <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+                </div>
+                <div class="footer-right">
+                    <span id="currentTime">Loading...</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Progress Toast -->
+        <div class="progress-toast" id="progressToast">
+            <span id="toastMessage">Progress saved</span>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
